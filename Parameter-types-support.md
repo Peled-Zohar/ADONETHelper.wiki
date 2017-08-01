@@ -1,9 +1,3 @@
-<style type="text/css">
-  td
-{
-font-size:10px;
-}
-</style>
 <table cellspacing=0 border=1>
 	<tr>
         <td colspan="5" align="center">Parameter types supported in ADONETHelper mapped to Syatem.Data enumns</td>
