@@ -3,6 +3,8 @@ To do that, you need to use the static method called `GetInstance` in the static
 This method receives two arguments. The first is a member of the `DataBaseType` enum, and then second is the connection string to the database.  
 Since you will use this instance to handle all your database CRUD statements, it's best to keep it as a class level variable and initialize it only once, in the data access class constructor:
 
+<!-- language: lang-cs -->  
+
     internal class DataAccess
     {
         private IDBHelper _DB;
