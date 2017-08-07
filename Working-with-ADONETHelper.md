@@ -1,6 +1,6 @@
 In order to work with **ADONETHelper** you need to initialize an instance that implements the IDBHelper interface.  
 To do that, you need to use the static method called `GetInstance` in the static class called `DBHelperFactory`.  
-This method receives two arguments. The first is a member of the `DataBaseType` enum, and then second is the connection string to the database.  
+This method receives two arguments. The first is a member of the `DataBaseType` enum, and the second is the connection string to the database.  
 Since you will use this instance to handle all your database CRUD statements, it's best to keep it as a class level variable and initialize it only once, in the data access class constructor:
 
 <!-- language: lang-cs -->  
@@ -40,7 +40,7 @@ Or update a table:
         return _DB.ExecuteNonQuery(sql, CommandType.Text, parameters);
     }
 
-You can also use stored procedures (with or without output parameters):
+You can also use stored procedures:
 
     internal Person GetPersonDetails(int id)
     {
